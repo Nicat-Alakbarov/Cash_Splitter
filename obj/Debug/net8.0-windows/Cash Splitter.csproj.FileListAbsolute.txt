@@ -1,0 +1,17 @@
+C:\Users\Nicat\Desktop\C#\Cash Splitter\bin\Debug\net8.0-windows\Cash Splitter.exe
+C:\Users\Nicat\Desktop\C#\Cash Splitter\bin\Debug\net8.0-windows\Cash Splitter.deps.json
+C:\Users\Nicat\Desktop\C#\Cash Splitter\bin\Debug\net8.0-windows\Cash Splitter.runtimeconfig.json
+C:\Users\Nicat\Desktop\C#\Cash Splitter\bin\Debug\net8.0-windows\Cash Splitter.dll
+C:\Users\Nicat\Desktop\C#\Cash Splitter\bin\Debug\net8.0-windows\Cash Splitter.pdb
+C:\Users\Nicat\Desktop\C#\Cash Splitter\obj\Debug\net8.0-windows\Cash_Splitter.Form1.resources
+C:\Users\Nicat\Desktop\C#\Cash Splitter\obj\Debug\net8.0-windows\Cash Splitter.csproj.GenerateResource.cache
+C:\Users\Nicat\Desktop\C#\Cash Splitter\obj\Debug\net8.0-windows\Cash Splitter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nicat\Desktop\C#\Cash Splitter\obj\Debug\net8.0-windows\Cash Splitter.AssemblyInfoInputs.cache
+C:\Users\Nicat\Desktop\C#\Cash Splitter\obj\Debug\net8.0-windows\Cash Splitter.AssemblyInfo.cs
+C:\Users\Nicat\Desktop\C#\Cash Splitter\obj\Debug\net8.0-windows\Cash Splitter.csproj.CoreCompileInputs.cache
+C:\Users\Nicat\Desktop\C#\Cash Splitter\obj\Debug\net8.0-windows\Cash Splitter.dll
+C:\Users\Nicat\Desktop\C#\Cash Splitter\obj\Debug\net8.0-windows\refint\Cash Splitter.dll
+C:\Users\Nicat\Desktop\C#\Cash Splitter\obj\Debug\net8.0-windows\Cash Splitter.pdb
+C:\Users\Nicat\Desktop\C#\Cash Splitter\obj\Debug\net8.0-windows\Cash Splitter.genruntimeconfig.cache
+C:\Users\Nicat\Desktop\C#\Cash Splitter\obj\Debug\net8.0-windows\ref\Cash Splitter.dll
+C:\Users\Nicat\Desktop\C#\Cash Splitter\obj\Debug\net8.0-windows\Cash_Splitter.Properties.Resources.resources
